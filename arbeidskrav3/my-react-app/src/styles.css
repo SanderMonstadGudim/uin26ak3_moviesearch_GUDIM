@@ -1,0 +1,151 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+}
+
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+}
+
+header {
+    margin-bottom: 2rem;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+h2 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: #444;
+}
+
+/* søkefelt */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    max-width: 400px;
+}
+
+label {
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+input[type="search"] {
+    padding: 0.5rem 0.75rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+}
+
+input[type="search"]:focus {
+    border-color: #555;
+}
+
+/* filmliste */
+ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+li {
+    width: 130px;
+}
+
+article a {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+article a:hover h3 {
+    text-decoration: underline;
+}
+
+article img {
+    border-radius: 4px;
+    width: 120px;
+    height: 178px;
+    object-fit: cover;
+}
+
+article h3 {
+    font-size: 0.85rem;
+    margin: 0.4rem 0 0.1rem;
+}
+
+article time {
+    font-size: 0.8rem;
+    color: #777;
+}
+
+figure {
+    width: 120px;
+    height: 178px;
+    background: #ddd;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+}
+
+figcaption {
+    font-size: 0.75rem;
+    color: #666;
+    text-align: center;
+    padding: 0.5rem;
+}
+
+/* filmside */
+article > section {
+    display: flex;
+    gap: 2rem;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+}
+
+article > section img {
+    border-radius: 6px;
+    width: 250px;
+}
+
+article > section > section {
+    max-width: 500px;
+}
+
+article > section ul {
+    flex-direction: column;
+    gap: 0.3rem;
+    margin-top: 1rem;
+    padding-left: 1rem;
+    list-style: disc;
+}
+
+nav {
+    margin-bottom: 1rem;
+}
+
+nav a {
+    color: #333;
+    font-size: 0.9rem;
+}
+
+p {
+    line-height: 1.6;
+}
